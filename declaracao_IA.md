@@ -28,6 +28,7 @@ Nosso grupo utilizou ferramentas de IA generativa como copiloto durante o desenv
 | Testes de laços (item g) | ChatGPT (GPT-6): revisão dos testes de laços existentes, identificação dos cenários exigidos pela etapa G e apoio à elaboração dos testes de limite de iterações. **Responsável pela revisão humana:** Luís Felipe Carmelo da Silva. |
 | Testes (etapas B a E) | ChatGPT (GPT-6): apoio à revisão dos testes do analisador léxico, parser, AST e interpretador, identificação de possíveis casos de borda e sugestões de testes complementares para o lexer. As sugestões foram avaliadas e os testes foram executados para conferir os resultados. |
 | Relatório | ChatGPT (GPT-6): apoio à revisão e organização de conteúdos técnicos e à análise dos testes das etapas B a E. A elaboração e organização do relatório final em PDF ficaram sob responsabilidade do trio. |
+| Vídeo de apresentação (item h) | Claude Opus 5.5: ajuste do roteiro e dos slides do vídeo, elaborados por João Paulo Melo Feitosa e Tiago Sales Guimarães, para que os três integrantes conseguissem apresentar suas partes. Claude Sonnet 5.5: sugestão de estrutura e tempos de roteiro, revisão técnica das gravações (duração, resolução, áudio e legibilidade) e orientação sobre gravação de tela. A demonstração foi gravada por Luís Felipe Carmelo da Silva, e os três integrantes participaram da gravação e da revisão do vídeo final. |
 
 ### Itens (c) e (d): parser e nós da AST
 
@@ -64,4 +65,4 @@ Nosso grupo utilizou ferramentas de IA generativa como copiloto durante o desenv
 - João Paulo Melo Feitosa
 - Tiago Sales Guimarães
 
-**Data da última atualização:** 26/11/2026.
+**Data da última atualização:** 29/11/2026.
