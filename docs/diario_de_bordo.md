@@ -140,3 +140,21 @@
 - **Resultado da validação:** `python -m pytest -q` concluiu com **215 testes aprovados e nenhum teste ignorado ou com falha**.
 - **Arquivos envolvidos:** `tests/validos/test_lacos.py`, `tests/invalidos/test_laco_infinito.py` e `src/interpreter.py` (implementação do limite de iterações já existente, exercitada pelos novos testes).
 - **Próximos passos:** incorporar ao relatório a descrição dos cenários de teste e a análise crítica do uso de IA exigidas pela etapa G; conferir a atualização do README, manter o resultado da suíte sincronizado com futuras alterações e fazer o vídeo (letra h).
+
+///////////////////////////////////////////////////////////////////////////////
+- **Fase:** vídeo de apresentação (item h)
+- **Quem fez o quê:**
+  - **João Paulo Melo Feitosa:** slides e narração da parte dele.
+  - **Tiago Sales Guimarães:** slides e narração da parte dele.
+  - **Luís Felipe Carmelo da Silva:** gravação da demonstração (`exemplos/programa_valido.ml` e `exemplos/programa_invalido.ml`) e inclusão do vídeo em `docs/apresentacao.mp4`.
+  - **Todos:** participaram da gravação, da revisão e da união das partes no vídeo final.
+- **Decisões tomadas e por quê:**
+  - A primeira versão do vídeo passava de 5 minutos (6:49) e a demonstração havia sido gravada filmando o monitor. O grupo regravou a demonstração com captura de tela e reduziu o vídeo para cerca de 5 minutos, para cumprir o limite de duração e a exigência de gravação de tela contínua.
+  - Como trecho de IA reescrito, o vídeo apresenta a justificativa da etapa A, que misturava estados do autômato com a definição da linguagem, e a relaciona ao teorema de Kleene.
+- **Uso de IA:**
+  - **Ferramentas:** Claude Opus 5.5 (João e Tiago) e Claude Sonnet 5.5 (Luís Felipe).
+  - **Apoio utilizado:** o Opus ajudou a ajustar o roteiro e os slides para que os três integrantes conseguissem apresentar; o Sonnet sugeriu estrutura e tempos de roteiro, fez a revisão técnica das gravações (duração, resolução, áudio) e orientou a captura de tela. O grupo seguiu roteiro próprio.
+  - **Validação humana:** os três integrantes assistiram ao vídeo final e conferiram duração, áudio e legibilidade.
+- **Resultado da validação:** vídeo único em `docs/apresentacao.mp4`, com cerca de 5 minutos, referenciado no `README.md`.
+- **Arquivos envolvidos:** `docs/apresentacao.mp4` e `README.md`.
+- **Próximos passos:** abrir o vídeo pelo link do README em janela anônima e, antes do prazo, cada integrante postar o link do repositório no Teams.
